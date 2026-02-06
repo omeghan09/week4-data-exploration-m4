@@ -2,12 +2,11 @@
 
 **Course:** Introduction to Machine Learning  
 **Instructor: Becky Deitenbeck
-**Student:** [Your Name]  
-**Date:** [Submission Date]
+**Student: Meghan Oster
+**Date: 02/10/2026
 
 ## Assignment Overview
-
-This assignment focuses on practical data exploration, feature engineering, and basic modeling using Python and scikit-learn. You will also practice using GitHub to document and share your workflow.
+This assignment focuses on practical data exploration, feature engineering, and basic modeling using Python and scikit-learn.
 
 ## Instructions
 
@@ -31,7 +30,7 @@ This assignment focuses on practical data exploration, feature engineering, and 
 1. Clone this repository or download the notebook.  
 2. Install requirements:  
    pip install numpy pandas matplotlib scikit-learn
-3. Open the notebook in Jupyter Notebook or try out the following in Colab:
+3. Open the notebook in Jupyter Notebook
 
 ## Submission
 
